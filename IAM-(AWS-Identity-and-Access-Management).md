@@ -6,11 +6,11 @@ With AWS Identity and Access Management (IAM), you can specify who or what can a
 
 <img width="898" alt="Screenshot 2023-12-18 at 8 54 51 PM" src="https://github.com/Eproject000111/AWS/assets/122521983/eb3fd83b-dea8-45e3-85dc-555851beae6e">
 
-**Install aws cli follow below link** 
+### Install aws cli follow below link
 
 https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html
 
-**Baise configuration IAM in local system**
+### Baise configuration IAM in local system
 
 * aws configure
 * aws iam list-users
