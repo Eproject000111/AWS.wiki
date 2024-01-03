@@ -12,3 +12,4 @@ if this give us error of to many authentication failure, then use this one
 * ssh -i ec2Example.pem ec2-user@43.204.108.253
 if this give us error unprotected Private key file, then use this one
 * chmod 0400 ec2tutorial.pem, and then use previous one ssh -i ec2Example.pem ec2-user@43.204.108.253 commond
+* aws iam list-users
